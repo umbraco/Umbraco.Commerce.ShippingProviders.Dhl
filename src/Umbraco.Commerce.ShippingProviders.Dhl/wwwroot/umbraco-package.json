@@ -1,7 +1,7 @@
 {
   "id": "Umbraco.Commerce.ShippingProviders.Dhl",
   "name": "DHL shipping provider for Umbraco Commerce",
-  "version": "18.0.0",
+  "version": "19.0.0--rc.1.preview.0.g51e5eb2",
   "allowPackageTelemetry": true,
   "extensions": [
     {
